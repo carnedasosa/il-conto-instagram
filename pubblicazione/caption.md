@@ -13,6 +13,7 @@ Generato da `pubblicazione/carica.py`: non modificarlo a mano, cambia l'episodio
 | 2026-11-17T12:30 | e04-disco-discarica | pubblicato |
 | 2026-11-18T12:30 | e07-monopoly | pubblicato |
 | 2026-12-02T12:30 | e09-madoff | in calendario |
+| 2026-12-04T12:30 | e10-lady-gucci | in calendario |
 
 ## e01-wanna-marchi
 
@@ -194,4 +195,24 @@ Primo commento:
 
 ```
 Fonti: SEC, Ufficio dell'Ispettore generale, rapporto OIG-509 (sommario) https://www.sec.gov/files/oig-509-exec-summary.pdf · Time, 2 set 2009 https://time.com/archive/6906412/sec-internal-review-cites-multiple-failures-on-madoff/ · ABC News, 2 set 2009 https://abcnews.go.com/Business/sec-mishandled-madoff-probes-agency-watchdog/story?id=8477616 · Reuters via Insurance Journal, 3 set 2009 https://www.insurancejournal.com/news/national/2009/09/03/103505.htm · History.com (arresto, 11 dic 2008) https://www.history.com/this-day-in-history/december-11/billionaire-conman-bernard-madoff-arrested · PBS NewsHour, 12 mar 2009 https://www.pbs.org/newshour/politics/law-jan-june09-madoff_03-12 · PBS NewsHour, 29 giu 2009 https://www.pbs.org/newshour/show/madoff-sentenced-to-150-years-in-prison-for-ponzi-scheme · ABA Journal https://www.abajournal.com/news/article/madoff_gets_150_years · NBC News (AP) https://www.nbcnews.com/id/wbna31604191 · ABC News, The Madoff Chronicles https://abcnews.go.com/GMA/Books/read-excerpt-madoff-chronicles-brian-ross/story?id=8691679 · SIPC, 27 feb 2026 (rimborsi) https://www.sipc.org/news-and-media/news-releases/20260227 · Insurance Journal, 2 gen 2025 (fondo per le vittime) https://www.insurancejournal.com/news/national/2025/01/02/806703.htm
+```
+
+## e10-lady-gucci
+
+```
+Le figlie hanno pagato la madre, condannata per l'omicidio del padre.
+
+Il 27 marzo 1995 Maurizio Gucci viene ucciso a Milano, nell'androne del palazzo dei suoi uffici. Dopo quasi due anni di indagini, nel gennaio 1997, vengono arrestati l'ex moglie Patrizia Reggiani e quattro complici. Per i giudici è lei la mandante: 29 anni in primo grado, 26 definitivi. Nel 2011 rifiuta la semilibertà, che le avrebbe permesso di uscire di giorno per lavorare: secondo i giornali avrebbe detto di non aver mai lavorato in vita sua. Ma l'accordo di divorzio le garantiva un assegno a vita, e per i giudici, dopo la morte del padre, a pagarlo sono le figlie, come eredi. Nel 2023 chiudono la causa con un accordo da 3,9 milioni di euro.
+
+La pena si sconta, i debiti si ereditano. Voi avreste pagato?
+
+Ricostruzione con immagini e voce generate da IA. Fonti nei commenti.
+
+#ilconto #cronaca #storievere
+```
+
+Primo commento:
+
+```
+Fonti: Il Post, 27 mar 2015 https://www.ilpost.it/2015/03/27/maurizio-gucci/ · Il Giorno, omicidio Gucci https://www.ilgiorno.it/cronaca/omicidio-gucci-8d0998ac · Panorama https://www.panorama.it/attualita/cronaca/delitto-gucci-cosa-e-successo-patrizia-reggiani · The Irish Times, 4 nov 1998 https://www.irishtimes.com/news/gucci-s-ex-wife-gets-29-years-for-arranging-murder-1.210627 · Deseret News (AP), 3 nov 1998 https://www.deseret.com/1998/11/3/19410150/ex-wife-4-others-are-convicted-of-gucci-s-murder · ANSA, 16 feb 2017 https://www.ansa.it/english/news/2017/02/16/gucci-black-widow-set-to-end-parole-2_dd611c0c-acb0-476c-8ec6-4c6c097223fb.html · ANSA, 20 feb 2017 https://www.ansa.it/english/news/2017/02/20/gucci-black-widow-a-free-woman-again-3_b9b55347-cc6e-4df4-9a8f-ac6b6aa9cdf8.html · The Daily Beast, 23 ott 2011 https://www.thedailybeast.com/patrizia-reggiani-declines-parole-why-shed-rather-stay-in-prison · Blitz Quotidiano, 2011 https://archivio.blitzquotidiano.it/cronaca-italia/delitto-gucci-carcere-lavoro-reggiani-988381 · Blitz Quotidiano, 2013 https://archivio.blitzquotidiano.it/cronaca-italia/omicidio-gucci-patrizia-reggiani-esce-carcere-dopo-16-anni-1666493 · Il Giorno, 23 mag 2026 https://www.ilgiorno.it/milano/cronaca/caso-gucci-spiegato-in-breve-le-tappe-teik0f2q · Il Giorno, accordo e CEDU https://www.ilgiorno.it/milano/cronaca/allegra-gucci-accordo-cedu-dqrdnis0 · Il Giorno, eredità e vitalizio https://www.ilgiorno.it/milano/cronaca/eredita-gucci-vitalizio-eo70g4q7 · Open, 23 mag 2026 https://www.open.online/2026/05/23/allegra-gucci-vitalizio-patrizia-reggiani-sentenza-cedu/ · L'Unione Sarda, 23 mag 2026 https://www.unionesarda.it/news/italia/allegra-gucci-e-il-vitalizio-alla-madre-patrizia-reggiani-chi-ha-ucciso-ha-incassato-chi-ha-perso-il-padre-ha-pagato-ksomi4fn
 ```
