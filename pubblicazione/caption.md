@@ -4,14 +4,15 @@ Generato da `pubblicazione/carica.py`: non modificarlo a mano, cambia l'episodio
 
 | Quando | Reel | Stato |
 |---|---|---|
-| 2026-11-09T12:30 | e01-wanna-marchi | in calendario |
-| 2026-11-10T12:30 | e02-jet-pepsi | in calendario |
-| 2026-11-11T12:30 | e03-parmalat | in calendario |
-| 2026-11-12T12:30 | e08-diamanti-anversa | in calendario |
-| 2026-11-13T12:30 | e05-gioconda | in calendario |
-| 2026-11-16T12:30 | e06-caffe-sindona | in calendario |
-| 2026-11-17T12:30 | e04-disco-discarica | in calendario |
-| 2026-11-18T12:30 | e07-monopoly | in calendario |
+| 2026-11-09T12:30 | e01-wanna-marchi | pubblicato |
+| 2026-11-10T12:30 | e02-jet-pepsi | pubblicato |
+| 2026-11-11T12:30 | e03-parmalat | pubblicato |
+| 2026-11-12T12:30 | e08-diamanti-anversa | pubblicato |
+| 2026-11-13T12:30 | e05-gioconda | pubblicato |
+| 2026-11-16T12:30 | e06-caffe-sindona | pubblicato |
+| 2026-11-17T12:30 | e04-disco-discarica | pubblicato |
+| 2026-11-18T12:30 | e07-monopoly | pubblicato |
+| 2026-12-02T12:30 | e09-madoff | in calendario |
 
 ## e01-wanna-marchi
 
@@ -173,4 +174,24 @@ Primo commento:
 
 ```
 Fonti: comunicato del Dipartimento di Giustizia USA n. 01-422, 21 agosto 2001 (justice.gov/archive/opa/pr/2001/August/422ag.htm). CNBC, 7 febbraio 2020 (cnbc.com/2020/02/07/how-mcmillions-scam-rigged-the-mcdonalds-monopoly-game.html). AP via McSpotlight (mcspotlight.org/media/press/mcds/yahoonews100103.html). CBS News, "McBusted", 21 agosto 2001. AP, 22 agosto 2001 (arresti) e 20 luglio 2004 ("Convictions erased in McDonald's game scam"). Oxygen, 3 febbraio 2020. New York Times, 4 febbraio 2020 (ripubblicato da Star-Advertiser). Fox Business, 19 febbraio 2020.
+```
+
+## e09-madoff
+
+```
+La SEC era stata avvisata otto anni prima.
+
+Nel 2000 Harry Markopolos segnala alla SEC che i rendimenti di Bernard Madoff, così regolari, sono impossibili. Ci riprova nel 2001 e nel 2005, con un rapporto intitolato «Il più grande hedge fund del mondo è una frode». Madoff pagava i vecchi clienti con i soldi dei nuovi. Quando la SEC gli chiede il numero del suo conto al depositario dei titoli, lui pensa che sia finita, come racconterà dopo l'arresto: nessuno va a controllare. Nel dicembre 2008, con la crisi, i clienti rivogliono miliardi che non ci sono. Madoff confessa ai figli, che lo denunciano. Il 29 giugno 2009 prende 150 anni. Il conto lo pagano migliaia di clienti: molti, dopo anni di cause, hanno riavuto il capitale versato, nessuno i guadagni promessi.
+
+Bastava un controllo: perché nessuno l'ha fatto?
+
+Ricostruzione con immagini e voce generate da IA. Fonti nei commenti.
+
+#ilconto #madoff #truffe
+```
+
+Primo commento:
+
+```
+Fonti: SEC, Ufficio dell'Ispettore generale, rapporto OIG-509 (sommario) https://www.sec.gov/files/oig-509-exec-summary.pdf · Time, 2 set 2009 https://time.com/archive/6906412/sec-internal-review-cites-multiple-failures-on-madoff/ · ABC News, 2 set 2009 https://abcnews.go.com/Business/sec-mishandled-madoff-probes-agency-watchdog/story?id=8477616 · Reuters via Insurance Journal, 3 set 2009 https://www.insurancejournal.com/news/national/2009/09/03/103505.htm · History.com (arresto, 11 dic 2008) https://www.history.com/this-day-in-history/december-11/billionaire-conman-bernard-madoff-arrested · PBS NewsHour, 12 mar 2009 https://www.pbs.org/newshour/politics/law-jan-june09-madoff_03-12 · PBS NewsHour, 29 giu 2009 https://www.pbs.org/newshour/show/madoff-sentenced-to-150-years-in-prison-for-ponzi-scheme · ABA Journal https://www.abajournal.com/news/article/madoff_gets_150_years · NBC News (AP) https://www.nbcnews.com/id/wbna31604191 · ABC News, The Madoff Chronicles https://abcnews.go.com/GMA/Books/read-excerpt-madoff-chronicles-brian-ross/story?id=8691679 · SIPC, 27 feb 2026 (rimborsi) https://www.sipc.org/news-and-media/news-releases/20260227 · Insurance Journal, 2 gen 2025 (fondo per le vittime) https://www.insurancejournal.com/news/national/2025/01/02/806703.htm
 ```
