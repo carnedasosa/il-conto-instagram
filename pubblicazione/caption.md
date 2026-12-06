@@ -12,9 +12,10 @@ Generato da `pubblicazione/carica.py`: non modificarlo a mano, cambia l'episodio
 | 2026-11-16T12:30 | e06-caffe-sindona | pubblicato |
 | 2026-11-17T12:30 | e04-disco-discarica | pubblicato |
 | 2026-11-18T12:30 | e07-monopoly | pubblicato |
-| 2026-12-02T12:30 | e09-madoff | in calendario |
-| 2026-12-04T12:30 | e10-lady-gucci | in calendario |
+| 2026-12-02T12:30 | e09-madoff | pubblicato |
+| 2026-12-04T12:30 | e10-lady-gucci | pubblicato |
 | 2026-12-07T12:30 | e11-leeson-barings | in calendario |
+| 2026-12-09T12:30 | e12-uomo-dei-budini | in calendario |
 
 ## e01-wanna-marchi
 
@@ -236,4 +237,24 @@ Primo commento:
 
 ```
 Fonti: Hansard, Camera dei Comuni, 18 lug 1995 https://api.parliament.uk/historic-hansard/commons/1995/jul/18/barings · Hansard, Camera dei Lord, 18 lug 1995 https://api.parliament.uk/historic-hansard/lords/1995/jul/18/barings · Hansard, Camera dei Comuni, 27 feb 1995 https://api.parliament.uk/historic-hansard/commons/1995/feb/27/barings · Reserve Bank of Australia, Bulletin, nov 1995 https://www.rba.gov.au/publications/bulletin/1995/nov/1.html · CNBC, 26 feb 2020 https://www.cnbc.com/2020/02/26/barings-collapse-25-years-on-what-the-industry-learned-after-one-man-broke-a-bank.html · FIA https://www.fia.org/articles/25-years-ago-barings-offers-hard-lesson-risk-controls · City AM https://www.cityam.com/on-this-day-the-collapse-of-barings-bank/ · MoneyWeek https://moneyweek.com/381786/26-february-1995-rogue-trader-nick-leeson-breaks-barings-bank · AP via Spokesman-Review, 3 mar 1995 https://www.spokesman.com/stories/1995/mar/03/dutch-firm-offers-to-buy-barings-for-160/ · AP via Spokesman-Review, 7 mar 1995 https://www.spokesman.com/stories/1995/mar/07/dutch-rival-takes-formal-control-of-barings-loss · CBS News, 1999 https://www.cbsnews.com/news/rogue-trader-walks-free · ING, mar 2025 https://ing.com/news/2025/03/ings-1-deal-30-years-of-uk-growth.html · Gulf News https://gulfnews.com/today-history/december-2-1995-whiz-kid-trader-nick-leeson-jailed-1.1630065 · Crime+Investigation https://www.crimeandinvestigation.co.uk/crime-files/nick-leeson-rogue-trader/crimes · humanfactors101 https://humanfactors101.com/incidents/barings-bank/
+```
+
+## e12-uomo-dei-budini
+
+```
+Ha comprato più di dodicimila budini per volare gratis.
+
+Nel 1999 David Phillips, ingegnere in California, legge l'offerta della Healthy Choice: 500 miglia aeree ogni 10 codici a barre, il doppio per chi partecipa subito. I budini al cioccolato costano 25 centesimi l'uno: ne compra più di dodicimila, per circa 3.000 dollari. Le etichette da staccare sono troppe, così dona gran parte dei budini in beneficenza e i volontari lo aiutano a staccarle. Risultato: circa 1,25 milioni di miglia e uno sconto sulle tasse stimato intorno agli 800 dollari. La sua trovata ha ispirato una sottotrama del film «Ubriaco d'amore» (Punch-Drunk Love, 2002).
+
+Nessun trucco: aveva solo letto il regolamento, e le miglia le ha pagate l'azienda, che ha mantenuto la parola. Tu le leggi mai, le regole scritte in piccolo?
+
+Ricostruzione con immagini e voce generate da IA. Fonti nei commenti.
+
+#ilconto #storievere #curiosità
+```
+
+Primo commento:
+
+```
+Fonti: UC Davis, 4 feb 2000 https://www.ucdavis.edu/news/engineer-finds-sweet-travel-deal-cups-pudding · TIME, 27 mar 2000 https://time.com/archive/6740722/the-pudding-prince-of-frequent-flyer-miles/ · Snopes, 30 apr 2000 https://www.snopes.com/fact-check/pudding-on-the-ritz/ · UC Davis, 26 set 2003 https://www.ucdavis.edu/news/dave-phillips-quirky-world-suits-him-fine · UC Davis, 29 lug 2011 https://www.ucdavis.edu/news/pudding-guy-asks-who-wants-be-mileage-millionaire · HuffPost, 13 lug 2016 https://www.huffpost.com/entry/david-philipps-pudding-guy-travel-deals_us_577c9397e4b0a629c1ab35a7 · AP via Honolulu Star-Bulletin, 20 mag 2002 https://archives.starbulletin.com/2002/05/20/features/story4.html · InsideFlyer, 23 gen 2003 https://insideflyer.com/2003/01/23/reader-profile-3/
 ```
