@@ -1,14 +1,27 @@
 {
   "versione": 1,
-  "letto_il": "2026-12-09T10:36:14Z",
+  "letto_il": "2026-12-09T11:37:35Z",
   "account": {
     "username": "da.allora",
     "follower": 3,
     "seguiti": 2,
-    "post": 11
+    "post": 12
   },
   "insights": "ok",
   "post": [
+    {
+      "media_id": "17921813847541362",
+      "permalink": "https://www.instagram.com/reel/DgufLt7zz_v/",
+      "pubblicato_il": "2026-12-09T11:37:19+0000",
+      "tipo": "REELS",
+      "like": 0,
+      "commenti": 1,
+      "copertura": 0,
+      "visualizzazioni": 0,
+      "salvataggi": 0,
+      "condivisioni": 0,
+      "interazioni": 1
+    },
     {
       "media_id": "18140165170661887",
       "permalink": "https://www.instagram.com/reel/DgpVdG9B9KK/",
