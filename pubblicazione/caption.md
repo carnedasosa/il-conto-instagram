@@ -18,6 +18,7 @@ Generato da `pubblicazione/carica.py`: non modificarlo a mano, cambia l'episodio
 | 2026-12-09T12:30 | e12-uomo-dei-budini | pubblicato |
 | 2026-12-14T12:30 | e13-fyre-festival | in calendario |
 | 2026-12-16T12:30 | e14-calvi | in calendario |
+| 2026-12-18T12:30 | e15-van-meegeren | in calendario |
 
 ## e01-wanna-marchi
 
@@ -299,4 +300,24 @@ Primo commento:
 
 ```
 Fonti: Il Post, 18 giu 2022 https://www.ilpost.it/2022/06/18/roberto-calvi/ · NBC/AP, 18 apr 2005 https://www.nbcnews.com/news/amp/wbna7546141 · NBC/AP, 6 giu 2007 https://www.nbcnews.com/id/wbna19075395 · Irish Times, 7 giu 2007 https://www.irishtimes.com/news/five-acquitted-of-killing-god-s-banker-1.1209295 · Irish Times, 24 lug 2003 https://www.irishtimes.com/news/inquiry-reopens-into-death-of-god-s-banker-1.489650 · TIME, 11 apr 1983 https://time.com/archive/6857385/great-britain-most-foul/ · TIME, 21 mag 1984 https://time.com/archive/6860396/a-moral-duty/ · Irish Times, 29 ago 1998 https://www.irishtimes.com/news/three-former-bankers-who-brought-the-financial-affairs-of-the-vatican-into-disrepute-1.187746 · Libero, 17 lug 2010 https://www.liberoquotidiano.it/news/italia/21557768/calvi-non-si-suicido-ma-fu-ucciso/ · Blitzquotidiano, 17 nov 2011 https://archivio.blitzquotidiano.it/cronaca-italia/cassazione-no-a-riapertura-processo-per-flavio-carboni-1021172 · Camera dei deputati, 8 ott 1982 https://www.camera.it/application/xmanager/projects/leg17/file/Banco_Ambrosiano.pdf
+```
+
+## e15-van-meegeren
+
+```
+Per salvarsi dall'accusa di collaborazionismo, confessò di aver truffato Göring.
+
+1945. Tra i quadri di Hermann Göring recuperati dagli Alleati spunta «Cristo e l'adultera», un Vermeer che nessuno conosceva: il gerarca lo aveva avuto in cambio di 137 dipinti autentici. La pista porta al pittore olandese Han van Meegeren, arrestato per collaborazionismo per averlo venduto al nemico: rischiava una pena pesantissima. Lui confessa che è un falso, dipinto da lui. Per provarlo comincia a dipingerne un altro sotto sorveglianza, davanti a testimoni, e spiega il suo metodo: resina mescolata ai colori e quadro finito cotto in forno. Le analisi di laboratorio gli danno ragione. Con lo stesso metodo aveva già ingannato gli esperti: alla fine degli anni Trenta la sua «Cena in Emmaus», salutata come un capolavoro di Vermeer, era stata comprata per 520.000 fiorini per il museo Boijmans di Rotterdam. Nel 1947 è condannato a un anno per falso e truffa e muore d'infarto il 30 dicembre, prima di scontare la pena.
+
+Il suo capolavoro fu la confessione. Truffatore o eroe, secondo te?
+
+Ricostruzione con immagini e voce generate da IA. Fonti nei commenti.
+
+#ilconto #storievere #arte
+```
+
+Primo commento:
+
+```
+Fonti: Thomas Carr Howe, Salt Mines and Castles, 1946 https://www.gutenberg.org/cache/epub/68150/pg68150-images.html · NPR, 12 lug 2008 https://www.kuer.org/2008-07-11/how-mediocre-dutch-artist-cast-the-forgers-spell · Essential Vermeer https://www.essentialvermeer.com/misc/van_meegeren.html · NOS https://nos.nl/bevrijdingsjaar/bericht/2340937 · TIME, 18 nov 1946 https://time.com/archive/6773737/art-the-price-of-forgery · CODART, 16 set 2011 https://www.codart.nl/art-works/new-facts-on-forged-vermeer-painting/ · Deblaere, 1949 (DBNL) https://dbnl.org/tekst/_str005194901_01/_str005194901_01_0086.php · New York Review of Books, 6 nov 2008 · Forged, Oxford University Press 2013
 ```
