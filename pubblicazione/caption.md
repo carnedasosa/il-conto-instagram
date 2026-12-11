@@ -14,8 +14,9 @@ Generato da `pubblicazione/carica.py`: non modificarlo a mano, cambia l'episodio
 | 2026-11-18T12:30 | e07-monopoly | pubblicato |
 | 2026-12-02T12:30 | e09-madoff | pubblicato |
 | 2026-12-04T12:30 | e10-lady-gucci | pubblicato |
-| 2026-12-07T12:30 | e11-leeson-barings | in calendario |
-| 2026-12-09T12:30 | e12-uomo-dei-budini | in calendario |
+| 2026-12-07T12:30 | e11-leeson-barings | pubblicato |
+| 2026-12-09T12:30 | e12-uomo-dei-budini | pubblicato |
+| 2026-12-14T12:30 | e13-fyre-festival | in calendario |
 
 ## e01-wanna-marchi
 
@@ -257,4 +258,24 @@ Primo commento:
 
 ```
 Fonti: UC Davis, 4 feb 2000 https://www.ucdavis.edu/news/engineer-finds-sweet-travel-deal-cups-pudding · TIME, 27 mar 2000 https://time.com/archive/6740722/the-pudding-prince-of-frequent-flyer-miles/ · Snopes, 30 apr 2000 https://www.snopes.com/fact-check/pudding-on-the-ritz/ · UC Davis, 26 set 2003 https://www.ucdavis.edu/news/dave-phillips-quirky-world-suits-him-fine · UC Davis, 29 lug 2011 https://www.ucdavis.edu/news/pudding-guy-asks-who-wants-be-mileage-millionaire · HuffPost, 13 lug 2016 https://www.huffpost.com/entry/david-philipps-pudding-guy-travel-deals_us_577c9397e4b0a629c1ab35a7 · AP via Honolulu Star-Bulletin, 20 mag 2002 https://archives.starbulletin.com/2002/05/20/features/story4.html · InsideFlyer, 23 gen 2003 https://insideflyer.com/2003/01/23/reader-profile-3/
+```
+
+## e13-fyre-festival
+
+```
+Pagarono anche 12.000 dollari per un festival di lusso. Trovarono delle tende.
+
+Primavera 2017, Great Exuma, Bahamas. Billy McFarland promette il Fyre Festival: ville di lusso, cucina gourmet, grandi concerti, lanciato su Instagram da modelle famose con lo stesso quadrato arancione. All'arrivo, il 27 aprile, gli ospiti trovano tende da emergenza; nessuno degli artisti annunciati si esibisce e la foto di un panino al formaggio in una vaschetta di polistirolo diventa virale. Il festival viene «rinviato» e non si è mai tenuto. McFarland si dichiara colpevole di frode: 80 investitori ci avevano messo 24 milioni di dollari. Mentre era libero su cauzione vendeva biglietti inesistenti per altri eventi, e nel 2018 è stato condannato a 6 anni di carcere per entrambe le truffe. Sull'isola, una ristoratrice rimasta senza pagamento è stata poi aiutata da una raccolta fondi online.
+
+La pubblicità era perfetta, mancava solo il festival. Ti fidi di quello che vedi su Instagram?
+
+Ricostruzione con immagini e voce generate da IA. Fonti nei commenti.
+
+#ilconto #storievere #truffe
+```
+
+Primo commento:
+
+```
+Fonti: AP, 11 ott 2018 https://komonews.com/news/entertainment/promoter-of-failed-fyre-festival-gets-6-years-in-prison · NBC News, 11 ott 2018 https://www.nbcnews.com/news/us-news/fyre-festival-organizer-billy-mcfarland-sentenced-6-years-fraud-charges-n919086 · NPR, 28 apr 2017 https://www.wwno.org/2017-04-28/paradise-lost-luxury-music-festival-turns-out-to-be-half-built-scene-of-chaos · NPR, 2 mag 2017 https://www.mprnews.org/story/2017/05/02/npr-how-fyres-organizers-used-influencers-to-market-a-festival-that-didnt-exist · Engadget, 10 mag 2017 https://engadget.com/2017/05/10/fyre-festival-instagram-influencers-kendall-jenner · AP, 1 mag 2017 https://chicago.suntimes.com/2017/5/1/18333399/fyre-fest-fiasco-bahamas-party-lives-dies-on-social-media · CBS News, 28 apr 2017 https://www.cbsnews.com/news/fyre-festival-canceled-after-guests-allege-hoax/ · Vice, il panino https://www.vice.com/en/article/the-full-story-of-the-legendary-fyre-festival-cheese-sandwich/ · Fortune, 14 giu 2018 https://fortune.com/2018/06/14/fyre-festival-founder-charged-ticket-fraud-nyc-vip-access/ · NBC News, 26 lug 2018 https://www.nbcnews.com/news/us-news/fyre-festival-organizer-pleads-guilty-additional-scam-charges-n894931 · ABC News, 25 gen 2019 https://abcnews.com/culture/story/fyre-festival-fallout-bahamas-restaurant-owner-receives-60544435 · CBS News, 22 gen 2019 https://www.cbsnews.com/amp/news/fyre-festival-bahamian-restaurant-owners-gofundme-campaign-recoups-more-than-100000-from-scam
 ```
