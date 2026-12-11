@@ -17,6 +17,7 @@ Generato da `pubblicazione/carica.py`: non modificarlo a mano, cambia l'episodio
 | 2026-12-07T12:30 | e11-leeson-barings | pubblicato |
 | 2026-12-09T12:30 | e12-uomo-dei-budini | pubblicato |
 | 2026-12-14T12:30 | e13-fyre-festival | in calendario |
+| 2026-12-16T12:30 | e14-calvi | in calendario |
 
 ## e01-wanna-marchi
 
@@ -278,4 +279,24 @@ Primo commento:
 
 ```
 Fonti: AP, 11 ott 2018 https://komonews.com/news/entertainment/promoter-of-failed-fyre-festival-gets-6-years-in-prison · NBC News, 11 ott 2018 https://www.nbcnews.com/news/us-news/fyre-festival-organizer-billy-mcfarland-sentenced-6-years-fraud-charges-n919086 · NPR, 28 apr 2017 https://www.wwno.org/2017-04-28/paradise-lost-luxury-music-festival-turns-out-to-be-half-built-scene-of-chaos · NPR, 2 mag 2017 https://www.mprnews.org/story/2017/05/02/npr-how-fyres-organizers-used-influencers-to-market-a-festival-that-didnt-exist · Engadget, 10 mag 2017 https://engadget.com/2017/05/10/fyre-festival-instagram-influencers-kendall-jenner · AP, 1 mag 2017 https://chicago.suntimes.com/2017/5/1/18333399/fyre-fest-fiasco-bahamas-party-lives-dies-on-social-media · CBS News, 28 apr 2017 https://www.cbsnews.com/news/fyre-festival-canceled-after-guests-allege-hoax/ · Vice, il panino https://www.vice.com/en/article/the-full-story-of-the-legendary-fyre-festival-cheese-sandwich/ · Fortune, 14 giu 2018 https://fortune.com/2018/06/14/fyre-festival-founder-charged-ticket-fraud-nyc-vip-access/ · NBC News, 26 lug 2018 https://www.nbcnews.com/news/us-news/fyre-festival-organizer-pleads-guilty-additional-scam-charges-n894931 · ABC News, 25 gen 2019 https://abcnews.com/culture/story/fyre-festival-fallout-bahamas-restaurant-owner-receives-60544435 · CBS News, 22 gen 2019 https://www.cbsnews.com/amp/news/fyre-festival-bahamian-restaurant-owners-gofundme-campaign-recoups-more-than-100000-from-scam
+```
+
+## e14-calvi
+
+```
+Trovarono il banchiere di Dio appeso sotto un ponte di Londra, con le pietre in tasca.
+
+18 giugno 1982. Roberto Calvi, presidente del Banco Ambrosiano, chiamato «il banchiere di Dio» per i suoi legami con il Vaticano e con lo IOR, viene trovato appeso sotto il ponte di Blackfriars, con circa 5 chili di pietre e mattoni addosso e migliaia di dollari in diverse valute. Pochi giorni prima era fuggito dall'Italia con un passaporto falso; condannato nel 1981 a 4 anni per reati valutari, era libero in attesa d'appello. Ad agosto il Banco Ambrosiano viene messo in liquidazione, con un buco di circa 1,3 miliardi di dollari. A Londra la prima inchiesta dice suicidio; quel verdetto viene annullato e la seconda, nel 1983, lascia il verdetto aperto. In Italia i giudici hanno stabilito che fu omicidio, ma tutti gli imputati sono stati assolti; le ultime assoluzioni sono diventate definitive in Cassazione nel novembre 2011. Nel 1984 lo IOR ha versato alle banche creditrici dell'Ambrosiano circa 240-250 milioni di dollari, per «coinvolgimento morale», senza riconoscere responsabilità.
+
+Un omicidio senza colpevoli. Un caso così si può ancora chiudere?
+
+Ricostruzione con immagini e voce generate da IA. Fonti nei commenti.
+
+#ilconto #storievere #misteriitaliani
+```
+
+Primo commento:
+
+```
+Fonti: Il Post, 18 giu 2022 https://www.ilpost.it/2022/06/18/roberto-calvi/ · NBC/AP, 18 apr 2005 https://www.nbcnews.com/news/amp/wbna7546141 · NBC/AP, 6 giu 2007 https://www.nbcnews.com/id/wbna19075395 · Irish Times, 7 giu 2007 https://www.irishtimes.com/news/five-acquitted-of-killing-god-s-banker-1.1209295 · Irish Times, 24 lug 2003 https://www.irishtimes.com/news/inquiry-reopens-into-death-of-god-s-banker-1.489650 · TIME, 11 apr 1983 https://time.com/archive/6857385/great-britain-most-foul/ · TIME, 21 mag 1984 https://time.com/archive/6860396/a-moral-duty/ · Irish Times, 29 ago 1998 https://www.irishtimes.com/news/three-former-bankers-who-brought-the-financial-affairs-of-the-vatican-into-disrepute-1.187746 · Libero, 17 lug 2010 https://www.liberoquotidiano.it/news/italia/21557768/calvi-non-si-suicido-ma-fu-ucciso/ · Blitzquotidiano, 17 nov 2011 https://archivio.blitzquotidiano.it/cronaca-italia/cassazione-no-a-riapertura-processo-per-flavio-carboni-1021172 · Camera dei deputati, 8 ott 1982 https://www.camera.it/application/xmanager/projects/leg17/file/Banco_Ambrosiano.pdf
 ```
